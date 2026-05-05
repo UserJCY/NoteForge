@@ -1,0 +1,5 @@
+config.json
+processed.json
+tmp/
+__pycache__/
+*.pyc
